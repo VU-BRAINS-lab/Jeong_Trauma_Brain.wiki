@@ -44,7 +44,7 @@ The scripts above analyze associations between regional CT and psychopathology f
 
 ## **Data extraction (Supplementary Tables 1-8)**
 
-In R, use this script: to extract data from the Mplus output files and perform FDR correction on the p-values. This script will create a .csv file with the factor name, standardized beta estimate, standard error of estimate, z-score, raw p-value, and FDR corrected p-value for each brain region that was included in the corresponding Mplus script and in the same order as analyzed in the script. 
+In R, use this script [HJ_ExtractingMplusResults_Trauma.R](https://github.com/VU-BRAINS-lab/Jeong_Trauma_Brain/blob/master/HJ_ExtractingMplusResults_Trauma.R) (Supplementary Tables 1-6) and [LD_BifactorVol_ExtractingMplusResults.R](https://github.com/VU-BRAINS-lab/Durham_bifactor_volume/blob/master/LD_BifactorVol_ExtractingMplusResults.R) (Supplementary Tables 7, 8) to extract data from the Mplus output files and perform FDR correction on the p-values. This script will create a .csv file with the factor name, standardized beta estimate, standard error of estimate, z-score, raw p-value, and FDR corrected p-value for each brain region that was included in the corresponding Mplus script and in the same order as analyzed in the script. 
 
 * Read Mplus output file (specify file name)
 * Read standardized results
