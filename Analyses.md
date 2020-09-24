@@ -19,7 +19,7 @@ The scripts above analyzes associations between regional CT/GMV and a latent tra
 * Standardizes the CT/GMV variables
 * Specifies the analysis estimator, iterations, and type
 * Runs a factor analysis with the KSADS items
-* Runs SEM models for each CT/GMV region according to the following formula: regional CT/GMV = age + sex + race/ethnicity + MRI model + average cortical thickness/total GMV + trauma
+* Runs SEM models for regional CT/GMV according to the following formula: regional CT/GMV = age + sex + race/ethnicity + MRI model + average CT/total GMV + trauma
 
 ## **Sensitivity regional CT and subcortical GMV analyses (Supplementary Tables 4, 5, 6)**
 
@@ -40,7 +40,7 @@ In Mplus, use the following scripts:
 The scripts above analyze associations between regional CT and psychopathology factors from the bifactor model (general psychopathology, specific conduct problems, specific internalizing, and specific ADHD). The first script controls for the primary covariates (age, sex, race/ethnicity, MRI model) and the second script controls for the primary covariates and additional sensitivity covariates of income and parental education. The scripts have same commands with the primary analyses above except:
 
 * Runs a confirmatory bifactor model with the CBCL items
-* Runs SEM models for each brain volume according to the following formula: regional GMV = age + sex + race/ethnicity + MRI model + average cortical thickness + general psychopathology + internalizing + ADHD + conduct problems
+* Runs SEM models for regional CT according to the following formula: regional CT = age + sex + race/ethnicity + MRI model + average CT + general psychopathology + internalizing + ADHD + conduct problems
 
 ## **Data extraction (Supplementary Tables 1-8)**
 
@@ -57,7 +57,7 @@ In R, use this script: to extract data from the Mplus output files and perform F
 
 ## **Demographics (Table 1)**
 
-In R, use
+In R, use [HJ_TraumaBrain_Demographics.R](https://github.com/VU-BRAINS-lab/Jeong_Trauma_Brain/blob/master/HJ_TraumaBrain_Demographics.R)
 to obtain the demographics for the final sample included in the primary analyses (N = 9,270).
 * Load data from the .dat file and append column names
 * Find mean and SD of sample age
