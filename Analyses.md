@@ -1,4 +1,4 @@
-`**Primary analyses with cortical thickness (CT) and cortical and subcortical gray matter volume (GMV) (Supplementary Tables 1, 2, 3)**`
+## **Primary analyses with cortical thickness (CT) and cortical and subcortical gray matter volume (GMV) (Supplementary Tables 1, 2, 3)**
 
 In Mplus, use the following scripts:
 
@@ -21,7 +21,7 @@ The scripts above analyzes associations between regional CT/GMV and a latent tra
 * Runs a factor analysis with the KSADS items
 * Runs SEM models for each CT/GMV region according to the following formula: regional CT/GMV = age + sex + race/ethnicity + MRI model + average cortical thickness/total GMV + trauma
 
-**Sensitivity regional CT and subcortical GMV analyses (Supplementary Tables 4, 5, 6)**
+## **Sensitivity regional CT and subcortical GMV analyses (Supplementary Tables 4, 5, 6)**
 
 In Mplus, use the following scripts:
 * Use [HJ_TraumaBrain_CorticalThickness_SES_SensitivityAnalysis.inp](https://github.com/VU-BRAINS-lab/Jeong_Trauma_Brain/blob/master/HJ_TraumaBrain_CorticalThickness_SES_SensitivityAnalysis.inp) to run the income and parental education sensitivity analyses for the regional CT
@@ -30,7 +30,7 @@ In Mplus, use the following scripts:
 
 All of the scripts above analyze associations between regional CT/subcortical GMV and the trauma variable controlling for the primary covariates (age, sex, race/ethnicity, MRI model), just as the primary scripts above. However, these scripts also control for the corresponding additional sensitivity covariates (income and parental education, ICV).
 
-**Sensitivity regional CT analyses with psychopathology factors (Supplementary Tables 7, 8)**
+## **Sensitivity regional CT analyses with psychopathology factors (Supplementary Tables 7, 8)**
 
 In Mplus, use the following scripts:
 
@@ -42,7 +42,7 @@ The scripts above analyze associations between regional CT and psychopathology f
 * Runs a confirmatory bifactor model with the CBCL items
 * Runs SEM models for each brain volume according to the following formula: regional GMV = age + sex + race/ethnicity + MRI model + average cortical thickness + general psychopathology + internalizing + ADHD + conduct problems
 
-**Data extraction (Supplementary Tables 1-8)**
+## **Data extraction (Supplementary Tables 1-8)**
 
 In R, use this script: to extract data from the Mplus output files and perform FDR correction on the p-values. This script will create a .csv file with the factor name, standardized beta estimate, standard error of estimate, z-score, raw p-value, and FDR corrected p-value for each brain region that was included in the corresponding Mplus script and in the same order as analyzed in the script. 
 
@@ -55,7 +55,7 @@ In R, use this script: to extract data from the Mplus output files and perform F
 * Create data frames to store data for each factor
 * Write data to .csv file (can specify file name accordingly)
 
-**Demographics (Table 1)**
+## **Demographics (Table 1)**
 
 In R, use
 to obtain the demographics for the final sample included in the primary analyses (N = 9,270).
@@ -66,5 +66,5 @@ to obtain the demographics for the final sample included in the primary analyses
 * Find number and percentage of each income category
 * Find number and percentage of each parental education category
 
-**Brain Figures (Figures 3)**
+## **Brain Figures (Figures 3)**
 * See Brain Figures 
