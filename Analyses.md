@@ -1,4 +1,4 @@
-## **Primary analyses with cortical thickness (CT) and cortical and subcortical gray matter volume (GMV) (Supplementary Tables 1, 2, 3)**
+# ## **Primary analyses with cortical thickness (CT) and cortical and subcortical gray matter volume (GMV) (Supplementary Tables 1, 2, 3)**
 
 In Mplus, use the following scripts:
 
