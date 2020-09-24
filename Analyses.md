@@ -67,4 +67,4 @@ to obtain the demographics for the final sample included in the primary analyses
 * Find number and percentage of each parental education category
 
 ## **Brain Figures (Figures 3)**
-* See Brain Figures 
+* See Brain Figures [here](https://github.com/VU-BRAINS-lab/Jeong_Trauma_Brain/wiki/Brain-Figures)
